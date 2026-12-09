@@ -1,0 +1,12 @@
+# rebuilt by setup.sh
+chimera-vocal-synth/
+.venv/
+__pycache__/
+
+# copyrighted song: source video, stems, renders, and its lyrics and melody
+*.mp4
+*.wav
+out/
+work/
+songs/cocomong.json
+tools/make_song.py
